@@ -1,6 +1,8 @@
 {
-  "versionName": "2.1.1",
-  "versionCode": 1100925,
-  "url": "https://github.com/LuckyCosine7042/hrt-journal/releases/tag/v2.1.1-1100925",
-  "sha256": "1c494f886956160d37fb2f6d2ec81069eed080c62e6a2f462eea06ef332b42f9"
+  "versionName": "2.5.0",
+  "versionCode": 1100926,
+  "url": "https://github.com/LuckyCosine7042/hrt-journal/releases/download/v2.5.0-1100926/app-debug.apk",
+  "apkUrl": "https://github.com/LuckyCosine7042/hrt-journal/releases/download/v2.5.0-1100926/app-debug.apk",
+  "releasePage": "https://github.com/LuckyCosine7042/hrt-journal/releases/tag/v2.5.0-1100926",
+  "sha256": "b77c59c8955b5507c21333fa97232a24984a58c8e4814c443316ff9a64992a99"
 }
